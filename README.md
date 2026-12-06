@@ -14,7 +14,7 @@
   ║                                                                  ║
   ║     PLAYER  ▸  MOHAMED GAMAL                                     ║
   ║     CLASS   ▸  LEAD SOFTWARE ENGINEER                            ║
-  ║     GUILD   ▸  AREEB TECHNOLOGY                                  ║
+  ║     GUILD   ▸  Koinz                                  ║
   ║     REGION  ▸  EGYPT                                             ║
   ║     LEVEL   ▸  9   ████████████████████░░   9+ YEARS             ║
   ║                                                                  ║
